@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="settings_group_options">
+        <item quantity="zero">%d خيار</item>
+        <item quantity="one">خيار واحد</item>
+        <item quantity="two">خياران</item>
+        <item quantity="few">%d خيارات</item>
+        <item quantity="many">%d خيارًا</item>
+        <item quantity="other">%d خيار</item>
+    </plurals>
+
+    <plurals name="clipboard_minutes">
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">%d دقيقة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%d دقائق</item>
+        <item quantity="many">%d دقيقة</item>
+        <item quantity="other">%d دقيقة</item>
+    </plurals>
+    <plurals name="clipboard_hours">
+        <item quantity="zero">%d ساعة</item>
+        <item quantity="one">%d ساعة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%d ساعات</item>
+        <item quantity="many">%d ساعة</item>
+        <item quantity="other">%d ساعة</item>
+    </plurals>
+    <plurals name="autofix_teach_min">
+        <item quantity="zero">%d حرف على الأقل</item>
+        <item quantity="one">حرف واحد على الأقل</item>
+        <item quantity="two">حرفان على الأقل</item>
+        <item quantity="few">%d أحرف على الأقل</item>
+        <item quantity="many">%d حرفًا على الأقل</item>
+        <item quantity="other">%d حرف على الأقل</item>
+    </plurals>
+    <plurals name="images_selected_count">
+        <item quantity="zero">لا صور محددة</item>
+        <item quantity="one">صورة واحدة محددة</item>
+        <item quantity="two">صورتان محددتان</item>
+        <item quantity="few">%d صور محددة</item>
+        <item quantity="many">%d صورة محددة</item>
+        <item quantity="other">%d صورة محددة</item>
+    </plurals>
+    <plurals name="images_status_near">
+        <item quantity="zero">لم تبقَ صور قبل الحد الأقصى</item>
+        <item quantity="one">بقيت صورة واحدة قبل الحد الأقصى</item>
+        <item quantity="two">بقيت صورتان قبل الحد الأقصى</item>
+        <item quantity="few">بقيت %d صور قبل الحد الأقصى</item>
+        <item quantity="many">بقيت %d صورة قبل الحد الأقصى</item>
+        <item quantity="other">بقيت %d صورة قبل الحد الأقصى</item>
+    </plurals>
+    <plurals name="images_deleted_toast">
+        <item quantity="zero">لم تُحذف صور</item>
+        <item quantity="one">حُذفت الصورة</item>
+        <item quantity="two">حُذفت صورتان</item>
+        <item quantity="few">حُذفت %d صور</item>
+        <item quantity="many">حُذفت %d صورة</item>
+        <item quantity="other">حُذفت %d صورة</item>
+    </plurals>
+    <plurals name="dictionary_selected_count">
+        <item quantity="zero">لا كلمات محددة</item>
+        <item quantity="one">كلمة واحدة محددة</item>
+        <item quantity="two">كلمتان محددتان</item>
+        <item quantity="few">%d كلمات محددة</item>
+        <item quantity="many">%d كلمة محددة</item>
+        <item quantity="other">%d كلمة محددة</item>
+    </plurals>
+    <plurals name="dictionary_deleted_toast">
+        <item quantity="zero">لم تُحذف كلمات</item>
+        <item quantity="one">حُذفت الكلمة</item>
+        <item quantity="two">حُذفت كلمتان</item>
+        <item quantity="few">حُذفت %d كلمات</item>
+        <item quantity="many">حُذفت %d كلمة</item>
+        <item quantity="other">حُذفت %d كلمة</item>
+    </plurals>
+</resources>
